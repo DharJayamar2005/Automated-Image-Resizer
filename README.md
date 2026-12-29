@@ -5,7 +5,7 @@ triggers a Lambda function that generates thumbnails in multiple sizes and store
 them in a separate bucket.
 
 ## Architecture
-(Add diagram here)
+
 
 ## Services
 - **S3** – source and thumbnail storage, event notifications
