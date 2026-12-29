@@ -1,0 +1,15 @@
+﻿output "source_bucket" {
+  description = "Upload original images here"
+  value       = aws_s3_bucket.source.id
+}
+
+
+output "dest_bucket" {
+  description = "Thumbnails appear here"
+  value       = aws_s3_bucket.dest.id
+}
+
+
+output "lambda_name" {
+  value = aws_lambda_function.resizer.function_name
+}

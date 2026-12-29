@@ -1,0 +1,10 @@
+﻿.env
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+lambda.zip
+build/
+__pycache__/
+*.pyc
+.aws/
